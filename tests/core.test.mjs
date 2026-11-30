@@ -7,14 +7,14 @@ const current = snapshot.queries.land_events.rows;
 const archive = snapshot.queries.unverified_leads.rows;
 const core = await import('../src/core.mjs').catch(() => null);
 
-test('weekly snapshot preserves 118 current events and 55 excluded archive rows', () => {
-  assert.equal(current.length, 118);
+test('weekly snapshot preserves 147 current events and 55 excluded archive rows', () => {
+  assert.equal(current.length, 147);
   assert.equal(archive.length, 55);
   assert.equal(current.filter(r => r.period_group === '9月基准').length, 22);
   assert.equal(current.filter(r => r.period_group === '10月衔接').length, 50);
-  assert.equal(current.filter(r => r.period_group === '11月续查').length, 46);
+  assert.equal(current.filter(r => r.period_group === '11月续查').length, 75);
   assert.ok(current.slice(0, 62).every(r => r.transaction_price === null));
-  assert.ok(current.filter(r => r.reference !== '2025Z00301').every(r => r.event_start === null));
+  assert.ok(current.filter(r => r.reference !== '2025Z00301' && !['挂牌出让公告','交易安排通知'].includes(r.category)).every(r => r.event_start === null));
 });
 
 test('search combines Chinese query, period and district', () => {
@@ -115,14 +115,40 @@ test('November 16 additions keep results, agreements and contract observations s
   assert.equal(current.filter(r=>r.reference==='2025Z00301').length,1);
 });
 
-test('November 23 separates first-party preview from index-only nodes', () => {
+test('November 23 keeps preview, older evidence and stable upgraded IDs distinct', () => {
   const added=current.filter(r=>r.first_recorded==='2026-11-23');
-  const [preview]=added.filter(r=>r.verification_group==='官方正文');
+  const preview=added.find(r=>r.category==='住宅用地清单与出让预告');
   const indexed=added.filter(r=>r.verification_group==='官方索引/搜索');
   assert.equal(added.length,16);
-  assert.equal(indexed.length,15);
+  assert.equal(indexed.length,13);
+  assert.deepEqual(added.filter(r=>r.checked_at==='2026-11-30').map(r=>r.id).sort(),['SHLAND-3318f70ee745','SHLAND-bca23dd11f84']);
   assert.deepEqual([preview.area_value, preview.area_unit, preview.plot_ratio], [5.73, '公顷', '1.7']);
   assert.equal(indexed.filter(r=>r.category==='市场观察信息发布').length,8);
   assert.equal(indexed.filter(r=>r.category==='交易结果公示（索引）').length,2);
   assert.ok(indexed.every(r=>r.area_value===null && r.starting_price===null && r.transaction_price===null && r.winner===null && r.land_use===null));
+});
+
+
+test('November 30 separates proposals, schedules and actual result notices', () => {
+  const added=current.filter(r=>r.first_recorded==='2026-11-30');
+  assert.equal(added.length,29);
+  assert.ok(added.every(r=>r.verification_group==='官方正文'));
+  const results=added.filter(r=>r.category==='交易结果公示');
+  assert.equal(results.length,3);
+  assert.equal(results.flatMap(r=>r.facts.match(/2026[0-9]{5}：/g)).length,7);
+  assert.ok(results.every(r=>r.transaction_price===null && r.event_start===null));
+  const schedule=added.find(r=>r.reference==='沪告字[2026]第099号');
+  assert.equal(schedule.event_start,'2026-11-30');
+  assert.equal(schedule.transaction_price,null);
+  const listing=added.find(r=>r.reference==='沪告字[2026]第104号');
+  assert.equal(listing.event_start,'2026-12-29');
+  assert.equal(listing.starting_price,null);
+  assert.ok(['184415万元','255078万元'].every(v=>listing.facts.includes(v)));
+  const qingpu=added.find(r=>r.reference==='202610201');
+  assert.equal(qingpu.starting_price,249005);
+  assert.equal(qingpu.transaction_price,null);
+  const packageNotice=current.find(r=>r.id==='SHLAND-3318f70ee745');
+  assert.ok(packageNotice.facts.includes('起始价233200万元均属组合'));
+  assert.equal(packageNotice.starting_price,null);
+  assert.ok(added.filter(r=>r.proposed_price!=null).every(r=>r.transaction_price===null && r.winner===null));
 });
