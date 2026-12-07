@@ -7,14 +7,15 @@ const current = snapshot.queries.land_events.rows;
 const archive = snapshot.queries.unverified_leads.rows;
 const core = await import('../src/core.mjs').catch(() => null);
 
-test('weekly snapshot preserves 147 current events and 55 excluded archive rows', () => {
-  assert.equal(current.length, 147);
+test('weekly snapshot preserves 163 current events and 55 excluded archive rows', () => {
+  assert.equal(current.length, 163);
   assert.equal(archive.length, 55);
   assert.equal(current.filter(r => r.period_group === '9月基准').length, 22);
   assert.equal(current.filter(r => r.period_group === '10月衔接').length, 50);
-  assert.equal(current.filter(r => r.period_group === '11月续查').length, 75);
+  assert.equal(current.filter(r => r.period_group === '11月续查').length, 78);
+  assert.equal(current.filter(r => r.period_group === '12月续查').length, 13);
   assert.ok(current.slice(0, 62).every(r => r.transaction_price === null));
-  assert.ok(current.filter(r => r.reference !== '2025Z00301' && !['挂牌出让公告','交易安排通知'].includes(r.category)).every(r => r.event_start === null));
+  assert.ok(current.filter(r => r.reference !== '2025Z00301' && !(r.reference === '沪告字[2026]第099号' && r.category === '交易结果公示') && !['挂牌出让公告','交易安排通知'].includes(r.category)).every(r => r.event_start === null));
 });
 
 test('search combines Chinese query, period and district', () => {
@@ -151,4 +152,28 @@ test('November 30 separates proposals, schedules and actual result notices', () 
   assert.ok(packageNotice.facts.includes('起始价233200万元均属组合'));
   assert.equal(packageNotice.starting_price,null);
   assert.ok(added.filter(r=>r.proposed_price!=null).every(r=>r.transaction_price===null && r.winner===null));
+});
+
+
+test('December 7 closes the 099 result separately from the schedule and preserves verified fields', () => {
+  const added = current.filter(r => r.first_recorded === '2026-12-07');
+  assert.equal(added.length, 16);
+  const result = added.find(r => r.category === '交易结果公示' && r.reference === '沪告字[2026]第099号');
+  assert.equal(result.event_start, '2026-11-30');
+  assert.equal(result.transaction_price, null);
+  assert.ok(['331514万元', '165493万元', '497007万元'].every(v => result.facts.includes(v)));
+  const [c] = core.filterRecords(added, {period_group:'12月续查', district:'浦东新区', q:'202611201'});
+  assert.equal(c.area_value, 8646.7);
+  assert.equal(c.starting_price, 1167);
+  assert.equal(c.transaction_price, null);
+  assert.ok(c.facts.includes('20年'));
+  const transfer = added.find(r => r.reference === '沪转告字（2026）第5号');
+  assert.equal(transfer.proposed_price, 297);
+  assert.equal(transfer.transaction_price, null);
+  assert.ok(transfer.facts.includes('3297万元'));
+  assert.equal(current.find(r => r.id === 'SHLAND-98dc868a3d2d').plot_ratio, '3.0');
+  assert.ok(added.filter(r => r.verification_group !== '官方正文').every(r =>
+    [r.area_value, r.starting_price, r.transaction_price, r.proposed_price, r.winner].every(x => x === null)));
+  const coverage = snapshot.queries.source_coverage.rows;
+  assert.equal(coverage.slice(0, 17).reduce((sum, r) => sum + r.count, 0), current.length);
 });
