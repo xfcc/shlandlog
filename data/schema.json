@@ -1,6 +1,6 @@
 {
   "land_events": {
-    "rows": 163,
+    "rows": 170,
     "fields": [
       "admission_status",
       "area_basis",
@@ -45,8 +45,8 @@
     "source": {
       "label": "当前第一方入库事件",
       "sourceType": "reviewed-public-source-snapshot",
-      "executedAt": "2026-12-07T01:06:30Z",
-      "period": "2026年9月基准与10–12月续查；本轮11月30日上次检索后至12月7日增量核验",
+      "executedAt": "2026-12-14T00:59:44Z",
+      "period": "2026年9月基准与10–12月续查；本轮12月7日上次检索后至12月14日增量核验",
       "timezone": "Asia/Shanghai",
       "filters": [
         "全区全用途；交易中心第一方发布/可追溯索引唯一入库",
@@ -69,7 +69,8 @@
         "本轮检索尝试至2026-11-02 09:01（上海时间），取得证据的最新发布日期为2026-10-31；不代表覆盖至11月2日。新增12条中10条仅核验第一方搜索索引缓存，2条直接核验市场信息正文（用途、出让面积与容积率，具体内容以出让公告为准）；均未核验成交价格与竞得人。站内检索直开超时、分页与动态栏目不完整；10月18–20日、24–27日及11月1–2日，以及变更、终止、二级市场仍有覆盖缺口。未检出不表示无事件。",
         "本轮检索尝试至2026-11-09 09:10（上海时间），取得证据的最新索引日期为2026-11-09，不声明全面覆盖。追加21条均直接核验第一方正文：本期11条公开信息节点、历史补录10条；其中11月9日转让节点回顾2025年5月21日交易，不是本期新成交。q=2026检索第1–5页及变更、终止、转让关键词首页可读，但未穷尽全部分页或所有动态栏目；10月18日、24–25日、11月1–2日及8日仍未取得对应节点，变更、终止及二级市场全量仍有覆盖缺口。未检出不表示无事件。",
         "本轮检索尝试至2026-11-30 09:06（上海时间）。本期新增29条11月24–30日第一方公开记录（29条正文，无历史补录）：2则挂牌公告、3则结果公示、8则协议类公示、13则市场观察、1则住宅用地预告、1则交易安排、1条出让地块详情。另将第102、103号既有公告补齐正文。 年度检索前五页与青浦地块定向索引取得证据，未穷尽分页、动态栏目、附件、变更、终止及二级市场；11月22–23日与29日仍未取得新节点。099号仅核实现场交易安排；未核到青浦第102号变更正文。发布日不等于成交日。",
-        "本期新增16条第一方公开节点（16条正文；历史补录0条），包括7则挂牌、7则协议公示、1则交易结果和1则二级市场转让公告；另校正第105号既有记录。新收录节点发布日期为11月30日至12月4日。12月7日定向地块索引已关联对应原公告，不单独计宗；未核得12月5–7日另行发布的公告正文。官网部分分页、动态结果、变更、终止和二级市场未穷尽，索引条款不明的字段留空。"
+        "本期新增16条第一方公开节点（16条正文；历史补录0条），包括7则挂牌、7则协议公示、1则交易结果和1则二级市场转让公告；另校正第105号既有记录。新收录节点发布日期为11月30日至12月4日。12月7日定向地块索引已关联对应原公告，不单独计宗；未核得12月5–7日另行发布的公告正文。官网部分分页、动态结果、变更、终止和二级市场未穷尽，索引条款不明的字段留空。",
+        "本期新增7条第一方正文节点，历史补录0条：3则挂牌公告（涉及4宗）、3则协议出让公示和1则二级市场转让结果。公告发布日期为12月8–12日。12月14日更新的地块资料关联原公告；嘉定云翔转让索引对应2025年既有结果，不计入本期。已核对年度检索前五页及变更、终止、转让、交易结果定向检索；未穷尽动态栏目、附件和分页，未检出不代表无事件。"
       ],
       "evidenceFlow": [
         {
@@ -83,6 +84,53 @@
         {
           "title": "补充",
           "detail": "媒体只允许关联已获准入依据的同地块同事件；不得代填官方披露字段。"
+        },
+        {
+          "at": "2026-12-14T00:59:44Z",
+          "method": "官网索引、第一方公告正文、地块及交易日程核对",
+          "url": "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=2026",
+          "pages": [
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_2.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_3.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_4.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_5.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E5%8F%98%E6%9B%B4",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E7%BB%88%E6%AD%A2",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E4%B8%AD%E6%AD%A2",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E8%BD%AC%E8%AE%A9",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E4%BA%A4%E6%98%93%E7%BB%93%E6%9E%9C",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E5%87%BA%E8%AE%A9%E9%A2%84%E5%91%8A",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E4%BA%A4%E6%98%93%E5%AE%89%E6%8E%92",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E5%B8%82%E5%9C%BA%E8%A7%82%E5%AF%9F",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611301",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611302",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611401",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611501",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=2026Z00501"
+          ],
+          "detailURLs": [
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/8dd6e729feb849e9a9b13220a7a009a0",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/e7fbab0956e2475b962fb25b7941961d",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/bf142cb8e83f4802a510a3a91c69d3ax_sp",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/9b0dfb4123ed46dd87305e86da21b471",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/c7a07f4ce4f44afd99dd5a6349966928",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/fecd59f214794b35ac564a3bca46fabd",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/ab5d5acc44e94117a8c11ea11bb1389c",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/008f1e8bd67b4f9ea79b3acb27c38b58",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/008f1e8bd67b4f9ea79b3acb27c38b58",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/ee505d72421f48949575046db6ca2213",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/ee505d72421f48949575046db6ca2213",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/d4420d40e1a341ae9811a3101cecf166",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/d4420d40e1a341ae9811a3101cecf166",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/8e56760ecdb0436ba60f8ac3096daf8c",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/8e56760ecdb0436ba60f8ac3096daf8c",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/efa53738d6e44b34be5cbbe2b4dd9efb",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/efa53738d6e44b34be5cbbe2b4dd9efb",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/506c82d6912d4392b0bf7ea39ffc6bd4_sp",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/506c82d6912d4392b0bf7ea39ffc6bd4_sp"
+          ],
+          "result": "本期新增7条第一方正文节点，历史补录0条：3则挂牌公告（涉及4宗）、3则协议出让公示和1则二级市场转让结果。公告发布日期为12月8–12日。12月14日更新的地块资料关联原公告；嘉定云翔转让索引对应2025年既有结果，不计入本期。已核对年度检索前五页及变更、终止、转让、交易结果定向检索；未穷尽动态栏目、附件和分页，未检出不代表无事件。"
         }
       ],
       "sourceRequests": [
@@ -276,6 +324,53 @@
             "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/cda06716c151445ab19f93f7a11ed579"
           ],
           "result": "本期新增16条第一方公开节点（16条正文；历史补录0条），包括7则挂牌、7则协议公示、1则交易结果和1则二级市场转让公告；另校正第105号既有记录。新收录节点发布日期为11月30日至12月4日。12月7日定向地块索引已关联对应原公告，不单独计宗；未核得12月5–7日另行发布的公告正文。官网部分分页、动态结果、变更、终止和二级市场未穷尽，索引条款不明的字段留空。"
+        },
+        {
+          "at": "2026-12-14T00:59:44Z",
+          "method": "官网索引、第一方公告正文、地块及交易日程核对",
+          "url": "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=2026",
+          "pages": [
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_2.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_3.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_4.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_5.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E5%8F%98%E6%9B%B4",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E7%BB%88%E6%AD%A2",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E4%B8%AD%E6%AD%A2",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E8%BD%AC%E8%AE%A9",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E4%BA%A4%E6%98%93%E7%BB%93%E6%9E%9C",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E5%87%BA%E8%AE%A9%E9%A2%84%E5%91%8A",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E4%BA%A4%E6%98%93%E5%AE%89%E6%8E%92",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E5%B8%82%E5%9C%BA%E8%A7%82%E5%AF%9F",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611301",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611302",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611401",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611501",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=2026Z00501"
+          ],
+          "detailURLs": [
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/8dd6e729feb849e9a9b13220a7a009a0",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/e7fbab0956e2475b962fb25b7941961d",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/bf142cb8e83f4802a510a3a91c69d3ax_sp",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/9b0dfb4123ed46dd87305e86da21b471",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/c7a07f4ce4f44afd99dd5a6349966928",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/fecd59f214794b35ac564a3bca46fabd",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/ab5d5acc44e94117a8c11ea11bb1389c",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/008f1e8bd67b4f9ea79b3acb27c38b58",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/008f1e8bd67b4f9ea79b3acb27c38b58",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/ee505d72421f48949575046db6ca2213",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/ee505d72421f48949575046db6ca2213",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/d4420d40e1a341ae9811a3101cecf166",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/d4420d40e1a341ae9811a3101cecf166",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/8e56760ecdb0436ba60f8ac3096daf8c",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/8e56760ecdb0436ba60f8ac3096daf8c",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/efa53738d6e44b34be5cbbe2b4dd9efb",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/efa53738d6e44b34be5cbbe2b4dd9efb",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/506c82d6912d4392b0bf7ea39ffc6bd4_sp",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/506c82d6912d4392b0bf7ea39ffc6bd4_sp"
+          ],
+          "result": "本期新增7条第一方正文节点，历史补录0条：3则挂牌公告（涉及4宗）、3则协议出让公示和1则二级市场转让结果。公告发布日期为12月8–12日。12月14日更新的地块资料关联原公告；嘉定云翔转让索引对应2025年既有结果，不计入本期。已核对年度检索前五页及变更、终止、转让、交易结果定向检索；未穷尽动态栏目、附件和分页，未检出不代表无事件。"
         }
       ]
     },
@@ -307,7 +402,7 @@
     ]
   },
   "source_coverage": {
-    "rows": 26,
+    "rows": 27,
     "fields": [
       "checked_at",
       "count",
@@ -323,8 +418,8 @@
     "source": {
       "label": "唯一来源覆盖说明",
       "sourceType": "reviewed-public-source-snapshot",
-      "executedAt": "2026-12-07T01:06:30Z",
-      "period": "2026年9月基准与10–12月续查；本轮11月30日上次检索后至12月7日增量核验",
+      "executedAt": "2026-12-14T00:59:44Z",
+      "period": "2026年9月基准与10–12月续查；本轮12月7日上次检索后至12月14日增量核验",
       "timezone": "Asia/Shanghai",
       "filters": [
         "全区全用途；交易中心第一方发布/可追溯索引唯一入库",
@@ -348,7 +443,8 @@
         "本轮检索尝试至2026-11-02 09:01（上海时间），取得证据的最新发布日期为2026-10-31；不代表覆盖至11月2日。新增12条中10条仅核验第一方搜索索引缓存，2条直接核验市场信息正文（用途、出让面积与容积率，具体内容以出让公告为准）；均未核验成交价格与竞得人。站内检索直开超时、分页与动态栏目不完整；10月18–20日、24–27日及11月1–2日，以及变更、终止、二级市场仍有覆盖缺口。未检出不表示无事件。",
         "本轮检索尝试至2026-11-09 09:10（上海时间），取得证据的最新索引日期为2026-11-09，不声明全面覆盖。追加21条均直接核验第一方正文：本期11条公开信息节点、历史补录10条；其中11月9日转让节点回顾2025年5月21日交易，不是本期新成交。q=2026检索第1–5页及变更、终止、转让关键词首页可读，但未穷尽全部分页或所有动态栏目；10月18日、24–25日、11月1–2日及8日仍未取得对应节点，变更、终止及二级市场全量仍有覆盖缺口。未检出不表示无事件。",
         "本轮检索尝试至2026-11-30 09:06（上海时间）。本期新增29条11月24–30日第一方公开记录（29条正文，无历史补录）：2则挂牌公告、3则结果公示、8则协议类公示、13则市场观察、1则住宅用地预告、1则交易安排、1条出让地块详情。另将第102、103号既有公告补齐正文。 年度检索前五页与青浦地块定向索引取得证据，未穷尽分页、动态栏目、附件、变更、终止及二级市场；11月22–23日与29日仍未取得新节点。099号仅核实现场交易安排；未核到青浦第102号变更正文。发布日不等于成交日。",
-        "本期新增16条第一方公开节点（16条正文；历史补录0条），包括7则挂牌、7则协议公示、1则交易结果和1则二级市场转让公告；另校正第105号既有记录。新收录节点发布日期为11月30日至12月4日。12月7日定向地块索引已关联对应原公告，不单独计宗；未核得12月5–7日另行发布的公告正文。官网部分分页、动态结果、变更、终止和二级市场未穷尽，索引条款不明的字段留空。"
+        "本期新增16条第一方公开节点（16条正文；历史补录0条），包括7则挂牌、7则协议公示、1则交易结果和1则二级市场转让公告；另校正第105号既有记录。新收录节点发布日期为11月30日至12月4日。12月7日定向地块索引已关联对应原公告，不单独计宗；未核得12月5–7日另行发布的公告正文。官网部分分页、动态结果、变更、终止和二级市场未穷尽，索引条款不明的字段留空。",
+        "本期新增7条第一方正文节点，历史补录0条：3则挂牌公告（涉及4宗）、3则协议出让公示和1则二级市场转让结果。公告发布日期为12月8–12日。12月14日更新的地块资料关联原公告；嘉定云翔转让索引对应2025年既有结果，不计入本期。已核对年度检索前五页及变更、终止、转让、交易结果定向检索；未穷尽动态栏目、附件和分页，未检出不代表无事件。"
       ],
       "evidenceFlow": [
         {
@@ -362,6 +458,53 @@
         {
           "title": "补充",
           "detail": "媒体只允许关联已获准入依据的同地块同事件；不得代填官方披露字段。"
+        },
+        {
+          "at": "2026-12-14T00:59:44Z",
+          "method": "官网索引、第一方公告正文、地块及交易日程核对",
+          "url": "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=2026",
+          "pages": [
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_2.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_3.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_4.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_5.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E5%8F%98%E6%9B%B4",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E7%BB%88%E6%AD%A2",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E4%B8%AD%E6%AD%A2",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E8%BD%AC%E8%AE%A9",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E4%BA%A4%E6%98%93%E7%BB%93%E6%9E%9C",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E5%87%BA%E8%AE%A9%E9%A2%84%E5%91%8A",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E4%BA%A4%E6%98%93%E5%AE%89%E6%8E%92",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E5%B8%82%E5%9C%BA%E8%A7%82%E5%AF%9F",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611301",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611302",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611401",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611501",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=2026Z00501"
+          ],
+          "detailURLs": [
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/8dd6e729feb849e9a9b13220a7a009a0",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/e7fbab0956e2475b962fb25b7941961d",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/bf142cb8e83f4802a510a3a91c69d3ax_sp",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/9b0dfb4123ed46dd87305e86da21b471",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/c7a07f4ce4f44afd99dd5a6349966928",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/fecd59f214794b35ac564a3bca46fabd",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/ab5d5acc44e94117a8c11ea11bb1389c",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/008f1e8bd67b4f9ea79b3acb27c38b58",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/008f1e8bd67b4f9ea79b3acb27c38b58",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/ee505d72421f48949575046db6ca2213",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/ee505d72421f48949575046db6ca2213",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/d4420d40e1a341ae9811a3101cecf166",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/d4420d40e1a341ae9811a3101cecf166",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/8e56760ecdb0436ba60f8ac3096daf8c",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/8e56760ecdb0436ba60f8ac3096daf8c",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/efa53738d6e44b34be5cbbe2b4dd9efb",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/efa53738d6e44b34be5cbbe2b4dd9efb",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/506c82d6912d4392b0bf7ea39ffc6bd4_sp",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/506c82d6912d4392b0bf7ea39ffc6bd4_sp"
+          ],
+          "result": "本期新增7条第一方正文节点，历史补录0条：3则挂牌公告（涉及4宗）、3则协议出让公示和1则二级市场转让结果。公告发布日期为12月8–12日。12月14日更新的地块资料关联原公告；嘉定云翔转让索引对应2025年既有结果，不计入本期。已核对年度检索前五页及变更、终止、转让、交易结果定向检索；未穷尽动态栏目、附件和分页，未检出不代表无事件。"
         }
       ],
       "sourceRequests": [
@@ -555,6 +698,53 @@
             "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/cda06716c151445ab19f93f7a11ed579"
           ],
           "result": "本期新增16条第一方公开节点（16条正文；历史补录0条），包括7则挂牌、7则协议公示、1则交易结果和1则二级市场转让公告；另校正第105号既有记录。新收录节点发布日期为11月30日至12月4日。12月7日定向地块索引已关联对应原公告，不单独计宗；未核得12月5–7日另行发布的公告正文。官网部分分页、动态结果、变更、终止和二级市场未穷尽，索引条款不明的字段留空。"
+        },
+        {
+          "at": "2026-12-14T00:59:44Z",
+          "method": "官网索引、第一方公告正文、地块及交易日程核对",
+          "url": "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=2026",
+          "pages": [
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_2.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_3.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_4.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search_5.jspx?q=2026",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E5%8F%98%E6%9B%B4",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E7%BB%88%E6%AD%A2",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E4%B8%AD%E6%AD%A2",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E8%BD%AC%E8%AE%A9",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E4%BA%A4%E6%98%93%E7%BB%93%E6%9E%9C",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E5%87%BA%E8%AE%A9%E9%A2%84%E5%91%8A",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E4%BA%A4%E6%98%93%E5%AE%89%E6%8E%92",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=%E5%B8%82%E5%9C%BA%E8%A7%82%E5%AF%9F",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611301",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611302",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611401",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=202611501",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/wz/search.jspx?q=2026Z00501"
+          ],
+          "detailURLs": [
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/8dd6e729feb849e9a9b13220a7a009a0",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/e7fbab0956e2475b962fb25b7941961d",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/bf142cb8e83f4802a510a3a91c69d3ax_sp",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/9b0dfb4123ed46dd87305e86da21b471",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/c7a07f4ce4f44afd99dd5a6349966928",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/fecd59f214794b35ac564a3bca46fabd",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/notice/info/head/ab5d5acc44e94117a8c11ea11bb1389c",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/008f1e8bd67b4f9ea79b3acb27c38b58",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/008f1e8bd67b4f9ea79b3acb27c38b58",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/ee505d72421f48949575046db6ca2213",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/ee505d72421f48949575046db6ca2213",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/d4420d40e1a341ae9811a3101cecf166",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/d4420d40e1a341ae9811a3101cecf166",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/8e56760ecdb0436ba60f8ac3096daf8c",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/8e56760ecdb0436ba60f8ac3096daf8c",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/efa53738d6e44b34be5cbbe2b4dd9efb",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/efa53738d6e44b34be5cbbe2b4dd9efb",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/info/506c82d6912d4392b0bf7ea39ffc6bd4_sp",
+            "https://biz.ghzyj.sh.gov.cn/shtdsc/jy/api/wz/blockInfo/schedulingInfo/506c82d6912d4392b0bf7ea39ffc6bd4_sp"
+          ],
+          "result": "本期新增7条第一方正文节点，历史补录0条：3则挂牌公告（涉及4宗）、3则协议出让公示和1则二级市场转让结果。公告发布日期为12月8–12日。12月14日更新的地块资料关联原公告；嘉定云翔转让索引对应2025年既有结果，不计入本期。已核对年度检索前五页及变更、终止、转让、交易结果定向检索；未穷尽动态栏目、附件和分页，未检出不代表无事件。"
         }
       ]
     },

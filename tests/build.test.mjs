@@ -42,7 +42,7 @@ test('every event has a shareable static detail and archive exclusion notice',as
       ids.push(row.id);
     }
   }
-  assert.equal(new Set(ids).size,218);
+  assert.equal(new Set(ids).size,225);
 });
 
 test('summary includes the December period instead of silently omitting new-month records', async()=>{
@@ -51,7 +51,7 @@ test('summary includes the December period instead of silently omitting new-mont
   assert.ok(stats.includes('<strong>22</strong><span>9月基准</span>'));
   assert.ok(stats.includes('<strong>50</strong><span>10月衔接</span>'));
   assert.ok(stats.includes('<strong>78</strong><span>11月续查</span>'));
-  assert.ok(stats.includes('<strong>13</strong><span>12月续查</span>'));
+  assert.ok(stats.includes('<strong>20</strong><span>12月续查</span>'));
 });
 
 test('all internal page and asset links resolve in the portable output',async()=>{
